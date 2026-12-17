@@ -253,3 +253,4 @@ Special thanks to:
 - [sharkdp](https://github.com/sharkdp) and his superb [fd](https://github.com/sharkdp/fd) from which I have stolen a lot of CI stuff.
 - [athityakumar](https://github.com/athityakumar) for the project [colorls](https://github.com/athityakumar/colorls)
 - [All the other contributors](https://github.com/lsd-rs/lsd/graphs/contributors)
+
