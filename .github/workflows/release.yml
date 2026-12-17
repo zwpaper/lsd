@@ -2,7 +2,7 @@ name: Release artifacts
 
 on:
   push:
-    branches: [main]
+    branches: [ci/verify-main-release-20261217]
     tags: ['v[0-9]*', 'V[0-9]*', '[0-9]*']
   workflow_dispatch:
 
